@@ -1,0 +1,41 @@
+package main
+
+import "fmt"
+
+// Function that accepts a pointer and modifies the original variable
+func modifyValue(x *int) {
+	*x = 100
+}
+
+type Student struct {
+	Name string
+	Age  int
+}
+
+func main() {
+
+	// (1) Referencing and Dereferencing
+	a := 50
+
+	fmt.Println("Value of a:", a)
+	fmt.Println("Address of a:", &a)
+	fmt.Println("Value using pointer:", *(&a))
+
+	// (2) Passing pointer to function
+	fmt.Println("\nBefore function call:", a)
+
+	modifyValue(&a)
+
+	fmt.Println("After function call:", a)
+
+	// (3) Allocate a struct using new()
+	s := new(Student)
+
+	// Access and modify fields through pointer
+	s.Name = "Dheeraj"
+	s.Age = 21
+
+	fmt.Println("\nStudent Details:")
+	fmt.Println("Name:", s.Name)
+	fmt.Println("Age:", s.Age)
+}

@@ -8,7 +8,7 @@ This repository contains Go programming exercises for Labs 01, 02, and 03.
 go run Dheru/Lab01/main.go
 go run Dheru/Lab02/ques1/main.go
 go run Dheru/Lab02/ques2/Ques2.go
-go run Dheru/Lab03/main01.go
+go run Dheru/Lab03/main.go
 ```
 
 Developed as part of the CSE coursework.
