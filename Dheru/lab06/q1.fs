@@ -1,4 +1,6 @@
 // Experiment 9: Marks Percentage & Division Classification using Pattern Matching
+module Q1
+
 open System
 
 // Function to determine division using pattern matching
@@ -9,28 +11,23 @@ let getDivision percentage =
     | p when p >= 40.0 -> "Third Division"
     | _ -> "Fail"
 
-[<EntryPoint>]
-let main argv =
-    Console.Write("Enter marks for Subject 1: ")
-    let m1 = float (Console.ReadLine())
+Console.Write("Enter marks for Subject 1: ")
+let m1 = float (Console.ReadLine())
 
-    Console.Write("Enter marks for Subject 2: ")
-    let m2 = float (Console.ReadLine())
+Console.Write("Enter marks for Subject 2: ")
+let m2 = float (Console.ReadLine())
 
-    Console.Write("Enter marks for Subject 3: ")
-    let m3 = float (Console.ReadLine())
+Console.Write("Enter marks for Subject 3: ")
+let m3 = float (Console.ReadLine())
 
-    Console.Write("Enter marks for Subject 4: ")
-    let m4 = float (Console.ReadLine())
+Console.Write("Enter marks for Subject 4: ")
+let m4 = float (Console.ReadLine())
 
-    let total = m1 + m2 + m3 + m4
-    let percentage = total / 4.0
-    let division = getDivision percentage
+let total = m1 + m2 + m3 + m4
+let percentage = total / 4.0
+let division = getDivision percentage
 
-    Console.WriteLine("\n----- RESULT -----")
-    Console.WriteLine(sprintf "Total Marks : %.2f / 400" total)
-    Console.WriteLine(sprintf "Percentage  : %.2f%%" percentage)
-    Console.WriteLine(sprintf "Division    : %s" division)
-
-    0
-
+Console.WriteLine("\n----- RESULT -----")
+Console.WriteLine(sprintf "Total Marks : %.2f / 400" total)
+Console.WriteLine(sprintf "Percentage  : %.2f%%" percentage)
+Console.WriteLine(sprintf "Division    : %s" division)

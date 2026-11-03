@@ -1,4 +1,6 @@
 // Question 2: Checks whether a given integer is prime using a recursive/functional approach.
+module Q2
+
 open System
 
 // Function to check if a number is prime using recursion and pattern matching

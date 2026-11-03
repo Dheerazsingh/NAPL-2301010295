@@ -1,0 +1,32 @@
+// Experiment 9: Marks Percentage & Division Classification using Pattern Matching
+open System
+
+// Function to determine division using pattern matching
+let getDivision percentage =
+    match percentage with
+    | p when p >= 60.0 -> "First Division"
+    | p when p >= 50.0 -> "Second Division"
+    | p when p >= 40.0 -> "Third Division"
+    | _ -> "Fail"
+
+Console.Write("Enter marks for Subject 1: ")
+let m1 = float (Console.ReadLine())
+
+Console.Write("Enter marks for Subject 2: ")
+let m2 = float (Console.ReadLine())
+
+Console.Write("Enter marks for Subject 3: ")
+let m3 = float (Console.ReadLine())
+
+Console.Write("Enter marks for Subject 4: ")
+let m4 = float (Console.ReadLine())
+
+let total = m1 + m2 + m3 + m4
+let percentage = total / 4.0
+let division = getDivision percentage
+
+Console.WriteLine("\n----- RESULT -----")
+Console.WriteLine(sprintf "Total Marks : %.2f / 400" total)
+Console.WriteLine(sprintf "Percentage  : %.2f%%" percentage)
+Console.WriteLine(sprintf "Division    : %s" division)
+
